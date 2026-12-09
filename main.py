@@ -6,7 +6,7 @@ Writes the chosen recipe line to entry.txt in the grader output folder
 bytes on every run. Standard library only.
 
 Gate (from the kit): /output/entry.txt must be UTF-8 text of 1 to 280
-characters, not only white space. The chosen recipe is 269 characters.
+characters, not only white space. The chosen recipe is 270 characters.
 """
 
 import os

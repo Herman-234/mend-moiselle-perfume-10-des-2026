@@ -10,7 +10,7 @@ Entry for the [How to Make Madam Moiselle Perfume](https://make.fun/bounty/u-gol
 
 > 30ml Madam Moiselle EDP: top orange 6, mandarin 4, bergamot 4, orange blossom 3; heart Turkish rose 5, jasmine 4, ylang ylang 3, mimosa 2; base patchouli 4, white musk 3, vanilla 3, vetiver 2, tonka 2, opoponax 2. 24ml alcohol, macerate 21 days dark, filter. Patch-test.
 
-269 characters. One short DIY recipe: an original "inspired by" recreation
+270 characters. One short DIY recipe: an original "inspired by" recreation
 from the public notes — all 14 notes with exact drop counts, grouped
 top/heart/base, 24ml perfumer's alcohol, 21 days dark maceration with a
 filter step, and a patch-test safety note. The commercial formula is
